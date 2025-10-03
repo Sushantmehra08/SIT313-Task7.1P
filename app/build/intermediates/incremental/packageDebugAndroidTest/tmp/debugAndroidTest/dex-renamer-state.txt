@@ -1,0 +1,7 @@
+#Fri Oct 03 21:06:49 AEST 2025
+base.0=C\:\\Users\\ROG\\Documents\\SIT313\\Task71P\\app\\build\\intermediates\\dex\\debugAndroidTest\\mergeProjectDexDebugAndroidTest\\0\\classes.dex
+base.1=C\:\\Users\\ROG\\Documents\\SIT313\\Task71P\\app\\build\\intermediates\\dex\\debugAndroidTest\\mergeProjectDexDebugAndroidTest\\12\\classes.dex
+path.0=0/classes.dex
+path.1=12/classes.dex
+renamed.0=classes.dex
+renamed.1=classes2.dex

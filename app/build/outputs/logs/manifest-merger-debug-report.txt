@@ -1,0 +1,687 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\ROG\Documents\SIT313\Task71P\app\src\main\AndroidManifest.xml:1:1-35:12
+INJECTED from C:\Users\ROG\Documents\SIT313\Task71P\app\src\main\AndroidManifest.xml:1:1-35:12
+INJECTED from C:\Users\ROG\Documents\SIT313\Task71P\app\src\main\AndroidManifest.xml:1:1-35:12
+INJECTED from C:\Users\ROG\Documents\SIT313\Task71P\app\src\main\AndroidManifest.xml:1:1-35:12
+MERGED from [com.google.firebase:firebase-firestore-ktx:25.1.1] C:\Users\ROG\.gradle\caches\transforms-3\9ffee9ecab525f4455d2dc60d384eb0d\transformed\jetified-firebase-firestore-ktx-25.1.1\AndroidManifest.xml:2:1-18:12
+MERGED from [com.google.firebase:firebase-appcheck-ktx:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\2c99b3585d3b88c0f1ad0903b946993b\transformed\jetified-firebase-appcheck-ktx-18.0.0\AndroidManifest.xml:15:1-30:12
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\ROG\.gradle\caches\transforms-3\66c8af0e92bb274030fdc4e7850bd9b6\transformed\material-1.12.0\AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.firebase:firebase-appcheck-debug:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\ab8f50599bc10f9159666a5c8b373f6a\transformed\jetified-firebase-appcheck-debug-18.0.0\AndroidManifest.xml:15:1-31:12
+MERGED from [com.google.firebase:firebase-appcheck-playintegrity:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\befdfbfe38ade57f0a106d748763566f\transformed\jetified-firebase-appcheck-playintegrity-18.0.0\AndroidManifest.xml:15:1-31:12
+MERGED from [com.google.firebase:firebase-auth-ktx:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\85d5a2af28844e2cbd39db7f0fdc14e0\transformed\jetified-firebase-auth-ktx-23.1.0\AndroidManifest.xml:2:1-17:12
+MERGED from [com.google.firebase:firebase-appcheck:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\c91287b18cb868541df58297f1a7b0c2\transformed\jetified-firebase-appcheck-18.0.0\AndroidManifest.xml:15:1-34:12
+MERGED from [com.google.firebase:firebase-firestore:25.1.1] C:\Users\ROG\.gradle\caches\transforms-3\03391659de02a509dcfcbcd383e95e26\transformed\jetified-firebase-firestore-25.1.1\AndroidManifest.xml:2:1-26:12
+MERGED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\4d13c868e60db0bc5428bdd58b885e43\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:17:1-75:12
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\ROG\.gradle\caches\transforms-3\de2f7fa8543bfebedff27626973c03eb\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:2:1-18:12
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ROG\.gradle\caches\transforms-3\f82992acf4f9a5a9415d1f97b897db05\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:17:1-44:12
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] C:\Users\ROG\.gradle\caches\transforms-3\a898fa9efb35f11963a9718d938e7bf6\transformed\jetified-credentials-1.2.0-rc01\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\ROG\.gradle\caches\transforms-3\a5445bf6704e1a8f2286fbb30e6b320f\transformed\jetified-firebase-auth-interop-20.0.0\AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\ROG\.gradle\caches\transforms-3\67af16c459212c92835168444b2f7c46\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:15:1-41:12
+MERGED from [com.google.android.recaptcha:recaptcha:18.5.1] C:\Users\ROG\.gradle\caches\transforms-3\c857dd0bf852b225567ce3609a7dec4d\transformed\jetified-recaptcha-18.5.1\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\ROG\.gradle\caches\transforms-3\eb2472ddb00ca82e4b5ec6c40bb7184d\transformed\constraintlayout-2.1.4\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\ROG\.gradle\caches\transforms-3\e19f03b61101ff9a17336984e18852b4\transformed\jetified-appcompat-resources-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\ROG\.gradle\caches\transforms-3\f7137200956f7c000dd59599406fe6ad\transformed\appcompat-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\ROG\.gradle\caches\transforms-3\a4ea090be082a62b4e62df230511e05c\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] C:\Users\ROG\.gradle\caches\transforms-3\5aa0c5a16e64675d8f9bef38ff0c7eb3\transformed\jetified-firebase-appcheck-interop-17.1.0\AndroidManifest.xml:15:1-23:12
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] C:\Users\ROG\.gradle\caches\transforms-3\630743ef466bc8263d732aead1da8346\transformed\jetified-firebase-database-collection-18.0.1\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\ROG\.gradle\caches\transforms-3\a46467c50097dd040c146719ba723067\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:17:1-40:12
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] C:\Users\ROG\.gradle\caches\transforms-3\31933cf17b2a2f52196c8a484d511797\transformed\jetified-play-services-auth-api-phone-18.0.2\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\ROG\.gradle\caches\transforms-3\5c429d2fe8d17389d3fef348e5513c79\transformed\jetified-play-services-fido-20.1.0\AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] C:\Users\ROG\.gradle\caches\transforms-3\265b5120bfdd396d9d4db3d4ad8a8515\transformed\jetified-play-services-auth-base-18.0.4\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\ROG\.gradle\caches\transforms-3\1280241673bbb7bed5742a9954429609\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:16:1-24:12
+MERGED from [com.google.android.play:integrity:1.3.0] C:\Users\ROG\.gradle\caches\transforms-3\2ffb78f709863890f24ba3b490769f94\transformed\jetified-integrity-1.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\ROG\.gradle\caches\transforms-3\ccf69302740f6036f3da6421c365464f\transformed\jetified-play-services-tasks-18.2.0\AndroidManifest.xml:2:1-5:12
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\ROG\.gradle\caches\transforms-3\8d6e12a8164cbff6b1deb8c041ea8a9d\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\ROG\.gradle\caches\transforms-3\5298c900ef770de2abbeba2ec69a6590\transformed\fragment-1.5.4\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\ROG\.gradle\caches\transforms-3\ded3f7beab70eb2e4afc37faa8ae533e\transformed\jetified-activity-1.8.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\ROG\.gradle\caches\transforms-3\0a83ba5c95e9ac95caeaab5620d49ec6\transformed\jetified-core-ktx-1.13.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\ROG\.gradle\caches\transforms-3\f73dcc513cb5afb3f988d0613d2047b6\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\ROG\.gradle\caches\transforms-3\2e9095f4abcd38e7d6f040f13ea18690\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\ROG\.gradle\caches\transforms-3\a5fd210e08dc9fafcbbec9c10a8a9c7c\transformed\transition-1.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\ROG\.gradle\caches\transforms-3\5c72665fca3d700606f63b3f59425fe1\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\ROG\.gradle\caches\transforms-3\c0d9c453e370045e504243f370daaa5f\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\ROG\.gradle\caches\transforms-3\30ecd7fef9525e35a49b570b37d1a51e\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\ROG\.gradle\caches\transforms-3\dd6b8e943afa72c1cd311452cd92d5bb\transformed\jetified-emoji2-views-helper-1.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\ROG\.gradle\caches\transforms-3\b299c4acaf6798e041a5060d0fc0a498\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\ROG\.gradle\caches\transforms-3\e760cc1016e08ccf16e563028f079f15\transformed\recyclerview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\ROG\.gradle\caches\transforms-3\a9e56e37fff7df4e63beeab43d00431c\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\ROG\.gradle\caches\transforms-3\8d4d6ebc77af4fe5559a5c56bba592f0\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\ROG\.gradle\caches\transforms-3\485731c88a410d0b1ab6bdea8da392c7\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\ROG\.gradle\caches\transforms-3\2d387030128034aab1b15efaa518bbdd\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.browser:browser:1.4.0] C:\Users\ROG\.gradle\caches\transforms-3\3d3fc6616e8caca727ae74f825089998\transformed\browser-1.4.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.13.1] C:\Users\ROG\.gradle\caches\transforms-3\34a9218f3b27da66aa7933fe69243709\transformed\core-1.13.1\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\ROG\.gradle\caches\transforms-3\5ee98578f8c154e898d5107ec1a34c41\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\ROG\.gradle\caches\transforms-3\60931fef1e6fc5a105298726db7301a8\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ROG\.gradle\caches\transforms-3\02718b280e8261e46de6acc677a9749f\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\ROG\.gradle\caches\transforms-3\30ee3128826fef5f9d75ae1cf56334a1\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\ROG\.gradle\caches\transforms-3\795e1b627e99f9b5243ea272887256d4\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\ROG\.gradle\caches\transforms-3\edadea0662c617e91a8ef6f342082a01\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\ROG\.gradle\caches\transforms-3\ae578b4fc14272c77480c6e697897821\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] C:\Users\ROG\.gradle\caches\transforms-3\df773affa0257aae6144270c2cdbb759\transformed\jetified-googleid-1.1.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\ROG\.gradle\caches\transforms-3\57e583fd68bb317bc78d7dba01f02542\transformed\jetified-annotation-experimental-1.4.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\ROG\.gradle\caches\transforms-3\ad4cfd54bf6f9e14de3c6c7783514df2\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\ROG\.gradle\caches\transforms-3\164d4a88ec6bcebd88c2c3413b59edd4\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ROG\.gradle\caches\transforms-3\6f096ea5bf2d7b9307e6f0e86f999c56\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:17:1-55:12
+MERGED from [com.google.firebase:firebase-components:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\930268279c3296268c27c9bf8be34c56\transformed\jetified-firebase-components-18.0.0\AndroidManifest.xml:15:1-20:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\ROG\.gradle\caches\transforms-3\3eb1283cde0de6d59b7de52f3b2986d7\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\ROG\.gradle\caches\transforms-3\adc56f9d8f548595fbbadeec5f84d5b0\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\ROG\.gradle\caches\transforms-3\4fd35c4de5c2f849b03bc602d33bef61\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\ROG\.gradle\caches\transforms-3\0256d5629c0ff641eeebe607f8477a3d\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\ROG\.gradle\caches\transforms-3\489fe9e5273cf010a9adab744d8da890\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\ROG\.gradle\caches\transforms-3\eeb8ccf096ac6c49f540b7c7b69eabd4\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\ROG\.gradle\caches\transforms-3\1b933883db8c75bd82d80c8abcdf2348\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\ROG\.gradle\caches\transforms-3\90c5b1415d0076eb9578808744b1cd52\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [io.grpc:grpc-android:1.62.2] C:\Users\ROG\.gradle\caches\transforms-3\343407b912602f7ef26f3736fa6a609a\transformed\jetified-grpc-android-1.62.2\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.firebase:protolite-well-known-types:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\ae7f595a8e34951ba9eab2251ffa7e5c\transformed\jetified-protolite-well-known-types-18.0.0\AndroidManifest.xml:2:1-11:12
+MERGED from [com.google.android.play:core-common:2.0.3] C:\Users\ROG\.gradle\caches\transforms-3\2cd859c7629e0211bf366ca947e4b89f\transformed\jetified-core-common-2.0.3\AndroidManifest.xml:2:1-21:12
+	package
+		ADDED from C:\Users\ROG\Documents\SIT313\Task71P\app\src\main\AndroidManifest.xml:2:5-34
+		INJECTED from C:\Users\ROG\Documents\SIT313\Task71P\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\ROG\Documents\SIT313\Task71P\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from C:\Users\ROG\Documents\SIT313\Task71P\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\ROG\Documents\SIT313\Task71P\app\src\main\AndroidManifest.xml:1:11-69
+uses-permission#android.permission.INTERNET
+ADDED from C:\Users\ROG\Documents\SIT313\Task71P\app\src\main\AndroidManifest.xml:4:5-67
+MERGED from [com.google.firebase:firebase-firestore:25.1.1] C:\Users\ROG\.gradle\caches\transforms-3\03391659de02a509dcfcbcd383e95e26\transformed\jetified-firebase-firestore-25.1.1\AndroidManifest.xml:11:5-67
+MERGED from [com.google.firebase:firebase-firestore:25.1.1] C:\Users\ROG\.gradle\caches\transforms-3\03391659de02a509dcfcbcd383e95e26\transformed\jetified-firebase-firestore-25.1.1\AndroidManifest.xml:11:5-67
+MERGED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\4d13c868e60db0bc5428bdd58b885e43\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:25:5-67
+MERGED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\4d13c868e60db0bc5428bdd58b885e43\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:25:5-67
+MERGED from [com.google.android.recaptcha:recaptcha:18.5.1] C:\Users\ROG\.gradle\caches\transforms-3\c857dd0bf852b225567ce3609a7dec4d\transformed\jetified-recaptcha-18.5.1\AndroidManifest.xml:7:5-67
+MERGED from [com.google.android.recaptcha:recaptcha:18.5.1] C:\Users\ROG\.gradle\caches\transforms-3\c857dd0bf852b225567ce3609a7dec4d\transformed\jetified-recaptcha-18.5.1\AndroidManifest.xml:7:5-67
+	android:name
+		ADDED from C:\Users\ROG\Documents\SIT313\Task71P\app\src\main\AndroidManifest.xml:4:22-64
+application
+ADDED from C:\Users\ROG\Documents\SIT313\Task71P\app\src\main\AndroidManifest.xml:6:5-33:19
+INJECTED from C:\Users\ROG\Documents\SIT313\Task71P\app\src\main\AndroidManifest.xml:6:5-33:19
+MERGED from [com.google.firebase:firebase-firestore-ktx:25.1.1] C:\Users\ROG\.gradle\caches\transforms-3\9ffee9ecab525f4455d2dc60d384eb0d\transformed\jetified-firebase-firestore-ktx-25.1.1\AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.firebase:firebase-firestore-ktx:25.1.1] C:\Users\ROG\.gradle\caches\transforms-3\9ffee9ecab525f4455d2dc60d384eb0d\transformed\jetified-firebase-firestore-ktx-25.1.1\AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.firebase:firebase-appcheck-ktx:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\2c99b3585d3b88c0f1ad0903b946993b\transformed\jetified-firebase-appcheck-ktx-18.0.0\AndroidManifest.xml:20:5-28:19
+MERGED from [com.google.firebase:firebase-appcheck-ktx:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\2c99b3585d3b88c0f1ad0903b946993b\transformed\jetified-firebase-appcheck-ktx-18.0.0\AndroidManifest.xml:20:5-28:19
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\ROG\.gradle\caches\transforms-3\66c8af0e92bb274030fdc4e7850bd9b6\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\ROG\.gradle\caches\transforms-3\66c8af0e92bb274030fdc4e7850bd9b6\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.firebase:firebase-appcheck-debug:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\ab8f50599bc10f9159666a5c8b373f6a\transformed\jetified-firebase-appcheck-debug-18.0.0\AndroidManifest.xml:21:5-29:19
+MERGED from [com.google.firebase:firebase-appcheck-debug:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\ab8f50599bc10f9159666a5c8b373f6a\transformed\jetified-firebase-appcheck-debug-18.0.0\AndroidManifest.xml:21:5-29:19
+MERGED from [com.google.firebase:firebase-appcheck-playintegrity:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\befdfbfe38ade57f0a106d748763566f\transformed\jetified-firebase-appcheck-playintegrity-18.0.0\AndroidManifest.xml:21:5-29:19
+MERGED from [com.google.firebase:firebase-appcheck-playintegrity:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\befdfbfe38ade57f0a106d748763566f\transformed\jetified-firebase-appcheck-playintegrity-18.0.0\AndroidManifest.xml:21:5-29:19
+MERGED from [com.google.firebase:firebase-auth-ktx:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\85d5a2af28844e2cbd39db7f0fdc14e0\transformed\jetified-firebase-auth-ktx-23.1.0\AndroidManifest.xml:7:5-15:19
+MERGED from [com.google.firebase:firebase-auth-ktx:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\85d5a2af28844e2cbd39db7f0fdc14e0\transformed\jetified-firebase-auth-ktx-23.1.0\AndroidManifest.xml:7:5-15:19
+MERGED from [com.google.firebase:firebase-appcheck:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\c91287b18cb868541df58297f1a7b0c2\transformed\jetified-firebase-appcheck-18.0.0\AndroidManifest.xml:21:5-32:19
+MERGED from [com.google.firebase:firebase-appcheck:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\c91287b18cb868541df58297f1a7b0c2\transformed\jetified-firebase-appcheck-18.0.0\AndroidManifest.xml:21:5-32:19
+MERGED from [com.google.firebase:firebase-firestore:25.1.1] C:\Users\ROG\.gradle\caches\transforms-3\03391659de02a509dcfcbcd383e95e26\transformed\jetified-firebase-firestore-25.1.1\AndroidManifest.xml:13:5-24:19
+MERGED from [com.google.firebase:firebase-firestore:25.1.1] C:\Users\ROG\.gradle\caches\transforms-3\03391659de02a509dcfcbcd383e95e26\transformed\jetified-firebase-firestore-25.1.1\AndroidManifest.xml:13:5-24:19
+MERGED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\4d13c868e60db0bc5428bdd58b885e43\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:28:5-73:19
+MERGED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\4d13c868e60db0bc5428bdd58b885e43\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:28:5-73:19
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\ROG\.gradle\caches\transforms-3\de2f7fa8543bfebedff27626973c03eb\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\ROG\.gradle\caches\transforms-3\de2f7fa8543bfebedff27626973c03eb\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:8:5-16:19
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ROG\.gradle\caches\transforms-3\f82992acf4f9a5a9415d1f97b897db05\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:23:5-42:19
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ROG\.gradle\caches\transforms-3\f82992acf4f9a5a9415d1f97b897db05\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:23:5-42:19
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\ROG\.gradle\caches\transforms-3\a5445bf6704e1a8f2286fbb30e6b320f\transformed\jetified-firebase-auth-interop-20.0.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\ROG\.gradle\caches\transforms-3\a5445bf6704e1a8f2286fbb30e6b320f\transformed\jetified-firebase-auth-interop-20.0.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\ROG\.gradle\caches\transforms-3\67af16c459212c92835168444b2f7c46\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:22:5-39:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\ROG\.gradle\caches\transforms-3\67af16c459212c92835168444b2f7c46\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:22:5-39:19
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\ROG\.gradle\caches\transforms-3\eb2472ddb00ca82e4b5ec6c40bb7184d\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\ROG\.gradle\caches\transforms-3\eb2472ddb00ca82e4b5ec6c40bb7184d\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] C:\Users\ROG\.gradle\caches\transforms-3\5aa0c5a16e64675d8f9bef38ff0c7eb3\transformed\jetified-firebase-appcheck-interop-17.1.0\AndroidManifest.xml:21:5-20
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] C:\Users\ROG\.gradle\caches\transforms-3\5aa0c5a16e64675d8f9bef38ff0c7eb3\transformed\jetified-firebase-appcheck-interop-17.1.0\AndroidManifest.xml:21:5-20
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\ROG\.gradle\caches\transforms-3\a46467c50097dd040c146719ba723067\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:22:5-38:19
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\ROG\.gradle\caches\transforms-3\a46467c50097dd040c146719ba723067\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:22:5-38:19
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\ROG\.gradle\caches\transforms-3\5c429d2fe8d17389d3fef348e5513c79\transformed\jetified-play-services-fido-20.1.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\ROG\.gradle\caches\transforms-3\5c429d2fe8d17389d3fef348e5513c79\transformed\jetified-play-services-fido-20.1.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\ROG\.gradle\caches\transforms-3\1280241673bbb7bed5742a9954429609\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\ROG\.gradle\caches\transforms-3\1280241673bbb7bed5742a9954429609\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.play:integrity:1.3.0] C:\Users\ROG\.gradle\caches\transforms-3\2ffb78f709863890f24ba3b490769f94\transformed\jetified-integrity-1.3.0\AndroidManifest.xml:5:5-6:19
+MERGED from [com.google.android.play:integrity:1.3.0] C:\Users\ROG\.gradle\caches\transforms-3\2ffb78f709863890f24ba3b490769f94\transformed\jetified-integrity-1.3.0\AndroidManifest.xml:5:5-6:19
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\ROG\.gradle\caches\transforms-3\ccf69302740f6036f3da6421c365464f\transformed\jetified-play-services-tasks-18.2.0\AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\ROG\.gradle\caches\transforms-3\ccf69302740f6036f3da6421c365464f\transformed\jetified-play-services-tasks-18.2.0\AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\ROG\.gradle\caches\transforms-3\8d6e12a8164cbff6b1deb8c041ea8a9d\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:5:5-7:19
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\ROG\.gradle\caches\transforms-3\8d6e12a8164cbff6b1deb8c041ea8a9d\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:5:5-7:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\ROG\.gradle\caches\transforms-3\b299c4acaf6798e041a5060d0fc0a498\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\ROG\.gradle\caches\transforms-3\b299c4acaf6798e041a5060d0fc0a498\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.1] C:\Users\ROG\.gradle\caches\transforms-3\34a9218f3b27da66aa7933fe69243709\transformed\core-1.13.1\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] C:\Users\ROG\.gradle\caches\transforms-3\34a9218f3b27da66aa7933fe69243709\transformed\core-1.13.1\AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ROG\.gradle\caches\transforms-3\02718b280e8261e46de6acc677a9749f\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ROG\.gradle\caches\transforms-3\02718b280e8261e46de6acc677a9749f\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ROG\.gradle\caches\transforms-3\6f096ea5bf2d7b9307e6f0e86f999c56\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ROG\.gradle\caches\transforms-3\6f096ea5bf2d7b9307e6f0e86f999c56\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\ROG\.gradle\caches\transforms-3\3eb1283cde0de6d59b7de52f3b2986d7\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\ROG\.gradle\caches\transforms-3\3eb1283cde0de6d59b7de52f3b2986d7\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\ROG\.gradle\caches\transforms-3\4fd35c4de5c2f849b03bc602d33bef61\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\ROG\.gradle\caches\transforms-3\4fd35c4de5c2f849b03bc602d33bef61\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [com.google.android.play:core-common:2.0.3] C:\Users\ROG\.gradle\caches\transforms-3\2cd859c7629e0211bf366ca947e4b89f\transformed\jetified-core-common-2.0.3\AndroidManifest.xml:11:5-19:19
+MERGED from [com.google.android.play:core-common:2.0.3] C:\Users\ROG\.gradle\caches\transforms-3\2cd859c7629e0211bf366ca947e4b89f\transformed\jetified-core-common-2.0.3\AndroidManifest.xml:11:5-19:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\ROG\Documents\SIT313\Task71P\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] C:\Users\ROG\.gradle\caches\transforms-3\34a9218f3b27da66aa7933fe69243709\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\Users\ROG\Documents\SIT313\Task71P\app\src\main\AndroidManifest.xml:9:9-35
+	android:label
+		ADDED from C:\Users\ROG\Documents\SIT313\Task71P\app\src\main\AndroidManifest.xml:8:9-32
+	android:allowBackup
+		ADDED from C:\Users\ROG\Documents\SIT313\Task71P\app\src\main\AndroidManifest.xml:7:9-35
+	android:theme
+		ADDED from C:\Users\ROG\Documents\SIT313\Task71P\app\src\main\AndroidManifest.xml:10:9-45
+	android:name
+		ADDED from C:\Users\ROG\Documents\SIT313\Task71P\app\src\main\AndroidManifest.xml:11:9-35
+activity#com.example.task71p.LoginActivity
+ADDED from C:\Users\ROG\Documents\SIT313\Task71P\app\src\main\AndroidManifest.xml:14:9-21:20
+	android:exported
+		ADDED from C:\Users\ROG\Documents\SIT313\Task71P\app\src\main\AndroidManifest.xml:16:13-36
+	android:name
+		ADDED from C:\Users\ROG\Documents\SIT313\Task71P\app\src\main\AndroidManifest.xml:15:13-42
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\ROG\Documents\SIT313\Task71P\app\src\main\AndroidManifest.xml:17:13-20:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\ROG\Documents\SIT313\Task71P\app\src\main\AndroidManifest.xml:18:17-69
+	android:name
+		ADDED from C:\Users\ROG\Documents\SIT313\Task71P\app\src\main\AndroidManifest.xml:18:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\ROG\Documents\SIT313\Task71P\app\src\main\AndroidManifest.xml:19:17-77
+	android:name
+		ADDED from C:\Users\ROG\Documents\SIT313\Task71P\app\src\main\AndroidManifest.xml:19:27-74
+activity#com.example.task71p.RegisterActivity
+ADDED from C:\Users\ROG\Documents\SIT313\Task71P\app\src\main\AndroidManifest.xml:24:9-26:40
+	android:exported
+		ADDED from C:\Users\ROG\Documents\SIT313\Task71P\app\src\main\AndroidManifest.xml:26:13-37
+	android:name
+		ADDED from C:\Users\ROG\Documents\SIT313\Task71P\app\src\main\AndroidManifest.xml:25:13-45
+activity#com.example.task71p.HomeActivity
+ADDED from C:\Users\ROG\Documents\SIT313\Task71P\app\src\main\AndroidManifest.xml:29:9-31:40
+	android:exported
+		ADDED from C:\Users\ROG\Documents\SIT313\Task71P\app\src\main\AndroidManifest.xml:31:13-37
+	android:name
+		ADDED from C:\Users\ROG\Documents\SIT313\Task71P\app\src\main\AndroidManifest.xml:30:13-41
+uses-sdk
+INJECTED from C:\Users\ROG\Documents\SIT313\Task71P\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\ROG\Documents\SIT313\Task71P\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\ROG\Documents\SIT313\Task71P\app\src\main\AndroidManifest.xml
+MERGED from [com.google.firebase:firebase-firestore-ktx:25.1.1] C:\Users\ROG\.gradle\caches\transforms-3\9ffee9ecab525f4455d2dc60d384eb0d\transformed\jetified-firebase-firestore-ktx-25.1.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-firestore-ktx:25.1.1] C:\Users\ROG\.gradle\caches\transforms-3\9ffee9ecab525f4455d2dc60d384eb0d\transformed\jetified-firebase-firestore-ktx-25.1.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-appcheck-ktx:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\2c99b3585d3b88c0f1ad0903b946993b\transformed\jetified-firebase-appcheck-ktx-18.0.0\AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-appcheck-ktx:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\2c99b3585d3b88c0f1ad0903b946993b\transformed\jetified-firebase-appcheck-ktx-18.0.0\AndroidManifest.xml:18:5-44
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\ROG\.gradle\caches\transforms-3\66c8af0e92bb274030fdc4e7850bd9b6\transformed\material-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\ROG\.gradle\caches\transforms-3\66c8af0e92bb274030fdc4e7850bd9b6\transformed\material-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-appcheck-debug:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\ab8f50599bc10f9159666a5c8b373f6a\transformed\jetified-firebase-appcheck-debug-18.0.0\AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-appcheck-debug:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\ab8f50599bc10f9159666a5c8b373f6a\transformed\jetified-firebase-appcheck-debug-18.0.0\AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-appcheck-playintegrity:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\befdfbfe38ade57f0a106d748763566f\transformed\jetified-firebase-appcheck-playintegrity-18.0.0\AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-appcheck-playintegrity:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\befdfbfe38ade57f0a106d748763566f\transformed\jetified-firebase-appcheck-playintegrity-18.0.0\AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-auth-ktx:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\85d5a2af28844e2cbd39db7f0fdc14e0\transformed\jetified-firebase-auth-ktx-23.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth-ktx:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\85d5a2af28844e2cbd39db7f0fdc14e0\transformed\jetified-firebase-auth-ktx-23.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-appcheck:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\c91287b18cb868541df58297f1a7b0c2\transformed\jetified-firebase-appcheck-18.0.0\AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-appcheck:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\c91287b18cb868541df58297f1a7b0c2\transformed\jetified-firebase-appcheck-18.0.0\AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-firestore:25.1.1] C:\Users\ROG\.gradle\caches\transforms-3\03391659de02a509dcfcbcd383e95e26\transformed\jetified-firebase-firestore-25.1.1\AndroidManifest.xml:6:5-44
+MERGED from [com.google.firebase:firebase-firestore:25.1.1] C:\Users\ROG\.gradle\caches\transforms-3\03391659de02a509dcfcbcd383e95e26\transformed\jetified-firebase-firestore-25.1.1\AndroidManifest.xml:6:5-44
+MERGED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\4d13c868e60db0bc5428bdd58b885e43\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:21:5-23:151
+MERGED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\4d13c868e60db0bc5428bdd58b885e43\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:21:5-23:151
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\ROG\.gradle\caches\transforms-3\de2f7fa8543bfebedff27626973c03eb\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\ROG\.gradle\caches\transforms-3\de2f7fa8543bfebedff27626973c03eb\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ROG\.gradle\caches\transforms-3\f82992acf4f9a5a9415d1f97b897db05\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:21:5-44
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ROG\.gradle\caches\transforms-3\f82992acf4f9a5a9415d1f97b897db05\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:21:5-44
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] C:\Users\ROG\.gradle\caches\transforms-3\a898fa9efb35f11963a9718d938e7bf6\transformed\jetified-credentials-1.2.0-rc01\AndroidManifest.xml:5:5-44
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] C:\Users\ROG\.gradle\caches\transforms-3\a898fa9efb35f11963a9718d938e7bf6\transformed\jetified-credentials-1.2.0-rc01\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\ROG\.gradle\caches\transforms-3\a5445bf6704e1a8f2286fbb30e6b320f\transformed\jetified-firebase-auth-interop-20.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\ROG\.gradle\caches\transforms-3\a5445bf6704e1a8f2286fbb30e6b320f\transformed\jetified-firebase-auth-interop-20.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\ROG\.gradle\caches\transforms-3\67af16c459212c92835168444b2f7c46\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:19:5-44
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\ROG\.gradle\caches\transforms-3\67af16c459212c92835168444b2f7c46\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:19:5-44
+MERGED from [com.google.android.recaptcha:recaptcha:18.5.1] C:\Users\ROG\.gradle\caches\transforms-3\c857dd0bf852b225567ce3609a7dec4d\transformed\jetified-recaptcha-18.5.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.recaptcha:recaptcha:18.5.1] C:\Users\ROG\.gradle\caches\transforms-3\c857dd0bf852b225567ce3609a7dec4d\transformed\jetified-recaptcha-18.5.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\ROG\.gradle\caches\transforms-3\eb2472ddb00ca82e4b5ec6c40bb7184d\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\ROG\.gradle\caches\transforms-3\eb2472ddb00ca82e4b5ec6c40bb7184d\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\ROG\.gradle\caches\transforms-3\e19f03b61101ff9a17336984e18852b4\transformed\jetified-appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\ROG\.gradle\caches\transforms-3\e19f03b61101ff9a17336984e18852b4\transformed\jetified-appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\ROG\.gradle\caches\transforms-3\f7137200956f7c000dd59599406fe6ad\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\ROG\.gradle\caches\transforms-3\f7137200956f7c000dd59599406fe6ad\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\ROG\.gradle\caches\transforms-3\a4ea090be082a62b4e62df230511e05c\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\ROG\.gradle\caches\transforms-3\a4ea090be082a62b4e62df230511e05c\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] C:\Users\ROG\.gradle\caches\transforms-3\5aa0c5a16e64675d8f9bef38ff0c7eb3\transformed\jetified-firebase-appcheck-interop-17.1.0\AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] C:\Users\ROG\.gradle\caches\transforms-3\5aa0c5a16e64675d8f9bef38ff0c7eb3\transformed\jetified-firebase-appcheck-interop-17.1.0\AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] C:\Users\ROG\.gradle\caches\transforms-3\630743ef466bc8263d732aead1da8346\transformed\jetified-firebase-database-collection-18.0.1\AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] C:\Users\ROG\.gradle\caches\transforms-3\630743ef466bc8263d732aead1da8346\transformed\jetified-firebase-database-collection-18.0.1\AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\ROG\.gradle\caches\transforms-3\a46467c50097dd040c146719ba723067\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\ROG\.gradle\caches\transforms-3\a46467c50097dd040c146719ba723067\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] C:\Users\ROG\.gradle\caches\transforms-3\31933cf17b2a2f52196c8a484d511797\transformed\jetified-play-services-auth-api-phone-18.0.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] C:\Users\ROG\.gradle\caches\transforms-3\31933cf17b2a2f52196c8a484d511797\transformed\jetified-play-services-auth-api-phone-18.0.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\ROG\.gradle\caches\transforms-3\5c429d2fe8d17389d3fef348e5513c79\transformed\jetified-play-services-fido-20.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\ROG\.gradle\caches\transforms-3\5c429d2fe8d17389d3fef348e5513c79\transformed\jetified-play-services-fido-20.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] C:\Users\ROG\.gradle\caches\transforms-3\265b5120bfdd396d9d4db3d4ad8a8515\transformed\jetified-play-services-auth-base-18.0.4\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] C:\Users\ROG\.gradle\caches\transforms-3\265b5120bfdd396d9d4db3d4ad8a8515\transformed\jetified-play-services-auth-base-18.0.4\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\ROG\.gradle\caches\transforms-3\1280241673bbb7bed5742a9954429609\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\ROG\.gradle\caches\transforms-3\1280241673bbb7bed5742a9954429609\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.play:integrity:1.3.0] C:\Users\ROG\.gradle\caches\transforms-3\2ffb78f709863890f24ba3b490769f94\transformed\jetified-integrity-1.3.0\AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.play:integrity:1.3.0] C:\Users\ROG\.gradle\caches\transforms-3\2ffb78f709863890f24ba3b490769f94\transformed\jetified-integrity-1.3.0\AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\ROG\.gradle\caches\transforms-3\ccf69302740f6036f3da6421c365464f\transformed\jetified-play-services-tasks-18.2.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\ROG\.gradle\caches\transforms-3\ccf69302740f6036f3da6421c365464f\transformed\jetified-play-services-tasks-18.2.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\ROG\.gradle\caches\transforms-3\8d6e12a8164cbff6b1deb8c041ea8a9d\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\ROG\.gradle\caches\transforms-3\8d6e12a8164cbff6b1deb8c041ea8a9d\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:3:5-44
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\ROG\.gradle\caches\transforms-3\5298c900ef770de2abbeba2ec69a6590\transformed\fragment-1.5.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\ROG\.gradle\caches\transforms-3\5298c900ef770de2abbeba2ec69a6590\transformed\fragment-1.5.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\ROG\.gradle\caches\transforms-3\ded3f7beab70eb2e4afc37faa8ae533e\transformed\jetified-activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\ROG\.gradle\caches\transforms-3\ded3f7beab70eb2e4afc37faa8ae533e\transformed\jetified-activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\ROG\.gradle\caches\transforms-3\0a83ba5c95e9ac95caeaab5620d49ec6\transformed\jetified-core-ktx-1.13.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\ROG\.gradle\caches\transforms-3\0a83ba5c95e9ac95caeaab5620d49ec6\transformed\jetified-core-ktx-1.13.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\ROG\.gradle\caches\transforms-3\f73dcc513cb5afb3f988d0613d2047b6\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\ROG\.gradle\caches\transforms-3\f73dcc513cb5afb3f988d0613d2047b6\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\ROG\.gradle\caches\transforms-3\2e9095f4abcd38e7d6f040f13ea18690\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\ROG\.gradle\caches\transforms-3\2e9095f4abcd38e7d6f040f13ea18690\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\ROG\.gradle\caches\transforms-3\a5fd210e08dc9fafcbbec9c10a8a9c7c\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\ROG\.gradle\caches\transforms-3\a5fd210e08dc9fafcbbec9c10a8a9c7c\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\ROG\.gradle\caches\transforms-3\5c72665fca3d700606f63b3f59425fe1\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\ROG\.gradle\caches\transforms-3\5c72665fca3d700606f63b3f59425fe1\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\ROG\.gradle\caches\transforms-3\c0d9c453e370045e504243f370daaa5f\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\ROG\.gradle\caches\transforms-3\c0d9c453e370045e504243f370daaa5f\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\ROG\.gradle\caches\transforms-3\30ecd7fef9525e35a49b570b37d1a51e\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\ROG\.gradle\caches\transforms-3\30ecd7fef9525e35a49b570b37d1a51e\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\ROG\.gradle\caches\transforms-3\dd6b8e943afa72c1cd311452cd92d5bb\transformed\jetified-emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\ROG\.gradle\caches\transforms-3\dd6b8e943afa72c1cd311452cd92d5bb\transformed\jetified-emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\ROG\.gradle\caches\transforms-3\b299c4acaf6798e041a5060d0fc0a498\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\ROG\.gradle\caches\transforms-3\b299c4acaf6798e041a5060d0fc0a498\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\ROG\.gradle\caches\transforms-3\e760cc1016e08ccf16e563028f079f15\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\ROG\.gradle\caches\transforms-3\e760cc1016e08ccf16e563028f079f15\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\ROG\.gradle\caches\transforms-3\a9e56e37fff7df4e63beeab43d00431c\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\ROG\.gradle\caches\transforms-3\a9e56e37fff7df4e63beeab43d00431c\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\ROG\.gradle\caches\transforms-3\8d4d6ebc77af4fe5559a5c56bba592f0\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\ROG\.gradle\caches\transforms-3\8d4d6ebc77af4fe5559a5c56bba592f0\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\ROG\.gradle\caches\transforms-3\485731c88a410d0b1ab6bdea8da392c7\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\ROG\.gradle\caches\transforms-3\485731c88a410d0b1ab6bdea8da392c7\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\ROG\.gradle\caches\transforms-3\2d387030128034aab1b15efaa518bbdd\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\ROG\.gradle\caches\transforms-3\2d387030128034aab1b15efaa518bbdd\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.browser:browser:1.4.0] C:\Users\ROG\.gradle\caches\transforms-3\3d3fc6616e8caca727ae74f825089998\transformed\browser-1.4.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.browser:browser:1.4.0] C:\Users\ROG\.gradle\caches\transforms-3\3d3fc6616e8caca727ae74f825089998\transformed\browser-1.4.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.13.1] C:\Users\ROG\.gradle\caches\transforms-3\34a9218f3b27da66aa7933fe69243709\transformed\core-1.13.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] C:\Users\ROG\.gradle\caches\transforms-3\34a9218f3b27da66aa7933fe69243709\transformed\core-1.13.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\ROG\.gradle\caches\transforms-3\5ee98578f8c154e898d5107ec1a34c41\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\ROG\.gradle\caches\transforms-3\5ee98578f8c154e898d5107ec1a34c41\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\ROG\.gradle\caches\transforms-3\60931fef1e6fc5a105298726db7301a8\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\ROG\.gradle\caches\transforms-3\60931fef1e6fc5a105298726db7301a8\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ROG\.gradle\caches\transforms-3\02718b280e8261e46de6acc677a9749f\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ROG\.gradle\caches\transforms-3\02718b280e8261e46de6acc677a9749f\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\ROG\.gradle\caches\transforms-3\30ee3128826fef5f9d75ae1cf56334a1\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\ROG\.gradle\caches\transforms-3\30ee3128826fef5f9d75ae1cf56334a1\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\ROG\.gradle\caches\transforms-3\795e1b627e99f9b5243ea272887256d4\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\ROG\.gradle\caches\transforms-3\795e1b627e99f9b5243ea272887256d4\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\ROG\.gradle\caches\transforms-3\edadea0662c617e91a8ef6f342082a01\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\ROG\.gradle\caches\transforms-3\edadea0662c617e91a8ef6f342082a01\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\ROG\.gradle\caches\transforms-3\ae578b4fc14272c77480c6e697897821\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\ROG\.gradle\caches\transforms-3\ae578b4fc14272c77480c6e697897821\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] C:\Users\ROG\.gradle\caches\transforms-3\df773affa0257aae6144270c2cdbb759\transformed\jetified-googleid-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] C:\Users\ROG\.gradle\caches\transforms-3\df773affa0257aae6144270c2cdbb759\transformed\jetified-googleid-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\ROG\.gradle\caches\transforms-3\57e583fd68bb317bc78d7dba01f02542\transformed\jetified-annotation-experimental-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\ROG\.gradle\caches\transforms-3\57e583fd68bb317bc78d7dba01f02542\transformed\jetified-annotation-experimental-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\ROG\.gradle\caches\transforms-3\ad4cfd54bf6f9e14de3c6c7783514df2\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\ROG\.gradle\caches\transforms-3\ad4cfd54bf6f9e14de3c6c7783514df2\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\ROG\.gradle\caches\transforms-3\164d4a88ec6bcebd88c2c3413b59edd4\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\ROG\.gradle\caches\transforms-3\164d4a88ec6bcebd88c2c3413b59edd4\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ROG\.gradle\caches\transforms-3\6f096ea5bf2d7b9307e6f0e86f999c56\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ROG\.gradle\caches\transforms-3\6f096ea5bf2d7b9307e6f0e86f999c56\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [com.google.firebase:firebase-components:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\930268279c3296268c27c9bf8be34c56\transformed\jetified-firebase-components-18.0.0\AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-components:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\930268279c3296268c27c9bf8be34c56\transformed\jetified-firebase-components-18.0.0\AndroidManifest.xml:18:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\ROG\.gradle\caches\transforms-3\3eb1283cde0de6d59b7de52f3b2986d7\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\ROG\.gradle\caches\transforms-3\3eb1283cde0de6d59b7de52f3b2986d7\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\ROG\.gradle\caches\transforms-3\adc56f9d8f548595fbbadeec5f84d5b0\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\ROG\.gradle\caches\transforms-3\adc56f9d8f548595fbbadeec5f84d5b0\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\ROG\.gradle\caches\transforms-3\4fd35c4de5c2f849b03bc602d33bef61\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\ROG\.gradle\caches\transforms-3\4fd35c4de5c2f849b03bc602d33bef61\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\ROG\.gradle\caches\transforms-3\0256d5629c0ff641eeebe607f8477a3d\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\ROG\.gradle\caches\transforms-3\0256d5629c0ff641eeebe607f8477a3d\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\ROG\.gradle\caches\transforms-3\489fe9e5273cf010a9adab744d8da890\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\ROG\.gradle\caches\transforms-3\489fe9e5273cf010a9adab744d8da890\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\ROG\.gradle\caches\transforms-3\eeb8ccf096ac6c49f540b7c7b69eabd4\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\ROG\.gradle\caches\transforms-3\eeb8ccf096ac6c49f540b7c7b69eabd4\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\ROG\.gradle\caches\transforms-3\1b933883db8c75bd82d80c8abcdf2348\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\ROG\.gradle\caches\transforms-3\1b933883db8c75bd82d80c8abcdf2348\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\ROG\.gradle\caches\transforms-3\90c5b1415d0076eb9578808744b1cd52\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\ROG\.gradle\caches\transforms-3\90c5b1415d0076eb9578808744b1cd52\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [io.grpc:grpc-android:1.62.2] C:\Users\ROG\.gradle\caches\transforms-3\343407b912602f7ef26f3736fa6a609a\transformed\jetified-grpc-android-1.62.2\AndroidManifest.xml:5:5-44
+MERGED from [io.grpc:grpc-android:1.62.2] C:\Users\ROG\.gradle\caches\transforms-3\343407b912602f7ef26f3736fa6a609a\transformed\jetified-grpc-android-1.62.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:protolite-well-known-types:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\ae7f595a8e34951ba9eab2251ffa7e5c\transformed\jetified-protolite-well-known-types-18.0.0\AndroidManifest.xml:7:5-9:41
+MERGED from [com.google.firebase:protolite-well-known-types:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\ae7f595a8e34951ba9eab2251ffa7e5c\transformed\jetified-protolite-well-known-types-18.0.0\AndroidManifest.xml:7:5-9:41
+MERGED from [com.google.android.play:core-common:2.0.3] C:\Users\ROG\.gradle\caches\transforms-3\2cd859c7629e0211bf366ca947e4b89f\transformed\jetified-core-common-2.0.3\AndroidManifest.xml:7:5-9:41
+MERGED from [com.google.android.play:core-common:2.0.3] C:\Users\ROG\.gradle\caches\transforms-3\2cd859c7629e0211bf366ca947e4b89f\transformed\jetified-core-common-2.0.3\AndroidManifest.xml:7:5-9:41
+	tools:overrideLibrary
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\4d13c868e60db0bc5428bdd58b885e43\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:23:9-148
+	android:targetSdkVersion
+		INJECTED from C:\Users\ROG\Documents\SIT313\Task71P\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\ROG\Documents\SIT313\Task71P\app\src\main\AndroidManifest.xml
+service#com.google.firebase.components.ComponentDiscoveryService
+ADDED from [com.google.firebase:firebase-firestore-ktx:25.1.1] C:\Users\ROG\.gradle\caches\transforms-3\9ffee9ecab525f4455d2dc60d384eb0d\transformed\jetified-firebase-firestore-ktx-25.1.1\AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.firebase:firebase-appcheck-ktx:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\2c99b3585d3b88c0f1ad0903b946993b\transformed\jetified-firebase-appcheck-ktx-18.0.0\AndroidManifest.xml:21:9-27:19
+MERGED from [com.google.firebase:firebase-appcheck-ktx:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\2c99b3585d3b88c0f1ad0903b946993b\transformed\jetified-firebase-appcheck-ktx-18.0.0\AndroidManifest.xml:21:9-27:19
+MERGED from [com.google.firebase:firebase-appcheck-debug:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\ab8f50599bc10f9159666a5c8b373f6a\transformed\jetified-firebase-appcheck-debug-18.0.0\AndroidManifest.xml:22:9-28:19
+MERGED from [com.google.firebase:firebase-appcheck-debug:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\ab8f50599bc10f9159666a5c8b373f6a\transformed\jetified-firebase-appcheck-debug-18.0.0\AndroidManifest.xml:22:9-28:19
+MERGED from [com.google.firebase:firebase-appcheck-playintegrity:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\befdfbfe38ade57f0a106d748763566f\transformed\jetified-firebase-appcheck-playintegrity-18.0.0\AndroidManifest.xml:22:9-28:19
+MERGED from [com.google.firebase:firebase-appcheck-playintegrity:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\befdfbfe38ade57f0a106d748763566f\transformed\jetified-firebase-appcheck-playintegrity-18.0.0\AndroidManifest.xml:22:9-28:19
+MERGED from [com.google.firebase:firebase-auth-ktx:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\85d5a2af28844e2cbd39db7f0fdc14e0\transformed\jetified-firebase-auth-ktx-23.1.0\AndroidManifest.xml:8:9-14:19
+MERGED from [com.google.firebase:firebase-auth-ktx:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\85d5a2af28844e2cbd39db7f0fdc14e0\transformed\jetified-firebase-auth-ktx-23.1.0\AndroidManifest.xml:8:9-14:19
+MERGED from [com.google.firebase:firebase-appcheck:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\c91287b18cb868541df58297f1a7b0c2\transformed\jetified-firebase-appcheck-18.0.0\AndroidManifest.xml:22:9-31:19
+MERGED from [com.google.firebase:firebase-appcheck:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\c91287b18cb868541df58297f1a7b0c2\transformed\jetified-firebase-appcheck-18.0.0\AndroidManifest.xml:22:9-31:19
+MERGED from [com.google.firebase:firebase-firestore:25.1.1] C:\Users\ROG\.gradle\caches\transforms-3\03391659de02a509dcfcbcd383e95e26\transformed\jetified-firebase-firestore-25.1.1\AndroidManifest.xml:14:9-23:19
+MERGED from [com.google.firebase:firebase-firestore:25.1.1] C:\Users\ROG\.gradle\caches\transforms-3\03391659de02a509dcfcbcd383e95e26\transformed\jetified-firebase-firestore-25.1.1\AndroidManifest.xml:14:9-23:19
+MERGED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\4d13c868e60db0bc5428bdd58b885e43\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:66:9-72:19
+MERGED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\4d13c868e60db0bc5428bdd58b885e43\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:66:9-72:19
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\ROG\.gradle\caches\transforms-3\de2f7fa8543bfebedff27626973c03eb\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\ROG\.gradle\caches\transforms-3\de2f7fa8543bfebedff27626973c03eb\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\ROG\.gradle\caches\transforms-3\67af16c459212c92835168444b2f7c46\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:30:9-38:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\ROG\.gradle\caches\transforms-3\67af16c459212c92835168444b2f7c46\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:30:9-38:19
+	android:exported
+		ADDED from [com.google.firebase:firebase-firestore-ktx:25.1.1] C:\Users\ROG\.gradle\caches\transforms-3\9ffee9ecab525f4455d2dc60d384eb0d\transformed\jetified-firebase-firestore-ktx-25.1.1\AndroidManifest.xml:11:13-37
+	tools:targetApi
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\ROG\.gradle\caches\transforms-3\67af16c459212c92835168444b2f7c46\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:34:13-32
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\ROG\.gradle\caches\transforms-3\67af16c459212c92835168444b2f7c46\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:32:13-43
+	android:name
+		ADDED from [com.google.firebase:firebase-firestore-ktx:25.1.1] C:\Users\ROG\.gradle\caches\transforms-3\9ffee9ecab525f4455d2dc60d384eb0d\transformed\jetified-firebase-firestore-ktx-25.1.1\AndroidManifest.xml:10:13-84
+meta-data#com.google.firebase.components:com.google.firebase.firestore.ktx.FirebaseFirestoreLegacyRegistrar
+ADDED from [com.google.firebase:firebase-firestore-ktx:25.1.1] C:\Users\ROG\.gradle\caches\transforms-3\9ffee9ecab525f4455d2dc60d384eb0d\transformed\jetified-firebase-firestore-ktx-25.1.1\AndroidManifest.xml:12:13-14:85
+	android:value
+		ADDED from [com.google.firebase:firebase-firestore-ktx:25.1.1] C:\Users\ROG\.gradle\caches\transforms-3\9ffee9ecab525f4455d2dc60d384eb0d\transformed\jetified-firebase-firestore-ktx-25.1.1\AndroidManifest.xml:14:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-firestore-ktx:25.1.1] C:\Users\ROG\.gradle\caches\transforms-3\9ffee9ecab525f4455d2dc60d384eb0d\transformed\jetified-firebase-firestore-ktx-25.1.1\AndroidManifest.xml:13:17-129
+meta-data#com.google.firebase.components:com.google.firebase.appcheck.ktx.FirebaseAppcheckLegacyRegistrar
+ADDED from [com.google.firebase:firebase-appcheck-ktx:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\2c99b3585d3b88c0f1ad0903b946993b\transformed\jetified-firebase-appcheck-ktx-18.0.0\AndroidManifest.xml:24:13-26:85
+	android:value
+		ADDED from [com.google.firebase:firebase-appcheck-ktx:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\2c99b3585d3b88c0f1ad0903b946993b\transformed\jetified-firebase-appcheck-ktx-18.0.0\AndroidManifest.xml:26:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-appcheck-ktx:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\2c99b3585d3b88c0f1ad0903b946993b\transformed\jetified-firebase-appcheck-ktx-18.0.0\AndroidManifest.xml:25:17-127
+meta-data#com.google.firebase.components:com.google.firebase.appcheck.debug.FirebaseAppCheckDebugRegistrar
+ADDED from [com.google.firebase:firebase-appcheck-debug:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\ab8f50599bc10f9159666a5c8b373f6a\transformed\jetified-firebase-appcheck-debug-18.0.0\AndroidManifest.xml:25:13-27:85
+	android:value
+		ADDED from [com.google.firebase:firebase-appcheck-debug:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\ab8f50599bc10f9159666a5c8b373f6a\transformed\jetified-firebase-appcheck-debug-18.0.0\AndroidManifest.xml:27:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-appcheck-debug:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\ab8f50599bc10f9159666a5c8b373f6a\transformed\jetified-firebase-appcheck-debug-18.0.0\AndroidManifest.xml:26:17-128
+meta-data#com.google.firebase.components:com.google.firebase.appcheck.playintegrity.FirebaseAppCheckPlayIntegrityRegistrar
+ADDED from [com.google.firebase:firebase-appcheck-playintegrity:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\befdfbfe38ade57f0a106d748763566f\transformed\jetified-firebase-appcheck-playintegrity-18.0.0\AndroidManifest.xml:25:13-27:85
+	android:value
+		ADDED from [com.google.firebase:firebase-appcheck-playintegrity:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\befdfbfe38ade57f0a106d748763566f\transformed\jetified-firebase-appcheck-playintegrity-18.0.0\AndroidManifest.xml:27:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-appcheck-playintegrity:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\befdfbfe38ade57f0a106d748763566f\transformed\jetified-firebase-appcheck-playintegrity-18.0.0\AndroidManifest.xml:26:17-144
+meta-data#com.google.firebase.components:com.google.firebase.auth.ktx.FirebaseAuthLegacyRegistrar
+ADDED from [com.google.firebase:firebase-auth-ktx:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\85d5a2af28844e2cbd39db7f0fdc14e0\transformed\jetified-firebase-auth-ktx-23.1.0\AndroidManifest.xml:11:13-13:85
+	android:value
+		ADDED from [com.google.firebase:firebase-auth-ktx:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\85d5a2af28844e2cbd39db7f0fdc14e0\transformed\jetified-firebase-auth-ktx-23.1.0\AndroidManifest.xml:13:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-auth-ktx:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\85d5a2af28844e2cbd39db7f0fdc14e0\transformed\jetified-firebase-auth-ktx-23.1.0\AndroidManifest.xml:12:17-119
+meta-data#com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckKtxRegistrar
+ADDED from [com.google.firebase:firebase-appcheck:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\c91287b18cb868541df58297f1a7b0c2\transformed\jetified-firebase-appcheck-18.0.0\AndroidManifest.xml:25:13-27:85
+	android:value
+		ADDED from [com.google.firebase:firebase-appcheck:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\c91287b18cb868541df58297f1a7b0c2\transformed\jetified-firebase-appcheck-18.0.0\AndroidManifest.xml:27:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-appcheck:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\c91287b18cb868541df58297f1a7b0c2\transformed\jetified-firebase-appcheck-18.0.0\AndroidManifest.xml:26:17-120
+meta-data#com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckRegistrar
+ADDED from [com.google.firebase:firebase-appcheck:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\c91287b18cb868541df58297f1a7b0c2\transformed\jetified-firebase-appcheck-18.0.0\AndroidManifest.xml:28:13-30:85
+	android:value
+		ADDED from [com.google.firebase:firebase-appcheck:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\c91287b18cb868541df58297f1a7b0c2\transformed\jetified-firebase-appcheck-18.0.0\AndroidManifest.xml:30:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-appcheck:18.0.0] C:\Users\ROG\.gradle\caches\transforms-3\c91287b18cb868541df58297f1a7b0c2\transformed\jetified-firebase-appcheck-18.0.0\AndroidManifest.xml:29:17-117
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [com.google.firebase:firebase-firestore:25.1.1] C:\Users\ROG\.gradle\caches\transforms-3\03391659de02a509dcfcbcd383e95e26\transformed\jetified-firebase-firestore-25.1.1\AndroidManifest.xml:10:5-79
+MERGED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\4d13c868e60db0bc5428bdd58b885e43\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:26:5-79
+MERGED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\4d13c868e60db0bc5428bdd58b885e43\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:26:5-79
+MERGED from [com.google.android.recaptcha:recaptcha:18.5.1] C:\Users\ROG\.gradle\caches\transforms-3\c857dd0bf852b225567ce3609a7dec4d\transformed\jetified-recaptcha-18.5.1\AndroidManifest.xml:8:5-79
+MERGED from [com.google.android.recaptcha:recaptcha:18.5.1] C:\Users\ROG\.gradle\caches\transforms-3\c857dd0bf852b225567ce3609a7dec4d\transformed\jetified-recaptcha-18.5.1\AndroidManifest.xml:8:5-79
+MERGED from [io.grpc:grpc-android:1.62.2] C:\Users\ROG\.gradle\caches\transforms-3\343407b912602f7ef26f3736fa6a609a\transformed\jetified-grpc-android-1.62.2\AndroidManifest.xml:7:5-79
+MERGED from [io.grpc:grpc-android:1.62.2] C:\Users\ROG\.gradle\caches\transforms-3\343407b912602f7ef26f3736fa6a609a\transformed\jetified-grpc-android-1.62.2\AndroidManifest.xml:7:5-79
+	android:name
+		ADDED from [com.google.firebase:firebase-firestore:25.1.1] C:\Users\ROG\.gradle\caches\transforms-3\03391659de02a509dcfcbcd383e95e26\transformed\jetified-firebase-firestore-25.1.1\AndroidManifest.xml:10:22-76
+meta-data#com.google.firebase.components:com.google.firebase.firestore.FirebaseFirestoreKtxRegistrar
+ADDED from [com.google.firebase:firebase-firestore:25.1.1] C:\Users\ROG\.gradle\caches\transforms-3\03391659de02a509dcfcbcd383e95e26\transformed\jetified-firebase-firestore-25.1.1\AndroidManifest.xml:17:13-19:85
+	android:value
+		ADDED from [com.google.firebase:firebase-firestore:25.1.1] C:\Users\ROG\.gradle\caches\transforms-3\03391659de02a509dcfcbcd383e95e26\transformed\jetified-firebase-firestore-25.1.1\AndroidManifest.xml:19:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-firestore:25.1.1] C:\Users\ROG\.gradle\caches\transforms-3\03391659de02a509dcfcbcd383e95e26\transformed\jetified-firebase-firestore-25.1.1\AndroidManifest.xml:18:17-122
+meta-data#com.google.firebase.components:com.google.firebase.firestore.FirestoreRegistrar
+ADDED from [com.google.firebase:firebase-firestore:25.1.1] C:\Users\ROG\.gradle\caches\transforms-3\03391659de02a509dcfcbcd383e95e26\transformed\jetified-firebase-firestore-25.1.1\AndroidManifest.xml:20:13-22:85
+	android:value
+		ADDED from [com.google.firebase:firebase-firestore:25.1.1] C:\Users\ROG\.gradle\caches\transforms-3\03391659de02a509dcfcbcd383e95e26\transformed\jetified-firebase-firestore-25.1.1\AndroidManifest.xml:22:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-firestore:25.1.1] C:\Users\ROG\.gradle\caches\transforms-3\03391659de02a509dcfcbcd383e95e26\transformed\jetified-firebase-firestore-25.1.1\AndroidManifest.xml:21:17-111
+activity#com.google.firebase.auth.internal.GenericIdpActivity
+ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\4d13c868e60db0bc5428bdd58b885e43\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:29:9-46:20
+	android:excludeFromRecents
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\4d13c868e60db0bc5428bdd58b885e43\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:31:13-46
+	android:launchMode
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\4d13c868e60db0bc5428bdd58b885e43\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:33:13-44
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\4d13c868e60db0bc5428bdd58b885e43\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:32:13-36
+	android:theme
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\4d13c868e60db0bc5428bdd58b885e43\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:34:13-72
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\4d13c868e60db0bc5428bdd58b885e43\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:30:13-80
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:firebase.auth+data:path:/+data:scheme:genericidp
+ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\4d13c868e60db0bc5428bdd58b885e43\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:35:13-45:29
+action#android.intent.action.VIEW
+ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\4d13c868e60db0bc5428bdd58b885e43\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:36:17-69
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\4d13c868e60db0bc5428bdd58b885e43\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:36:25-66
+category#android.intent.category.DEFAULT
+ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\4d13c868e60db0bc5428bdd58b885e43\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:38:17-76
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\4d13c868e60db0bc5428bdd58b885e43\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:38:27-73
+category#android.intent.category.BROWSABLE
+ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\4d13c868e60db0bc5428bdd58b885e43\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:39:17-78
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\4d13c868e60db0bc5428bdd58b885e43\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:39:27-75
+data
+ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\4d13c868e60db0bc5428bdd58b885e43\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:41:17-44:51
+	android:path
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\4d13c868e60db0bc5428bdd58b885e43\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:43:21-37
+	android:host
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\4d13c868e60db0bc5428bdd58b885e43\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:42:21-49
+	android:scheme
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\4d13c868e60db0bc5428bdd58b885e43\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:44:21-48
+activity#com.google.firebase.auth.internal.RecaptchaActivity
+ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\4d13c868e60db0bc5428bdd58b885e43\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:47:9-64:20
+	android:excludeFromRecents
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\4d13c868e60db0bc5428bdd58b885e43\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:49:13-46
+	android:launchMode
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\4d13c868e60db0bc5428bdd58b885e43\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:51:13-44
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\4d13c868e60db0bc5428bdd58b885e43\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:50:13-36
+	android:theme
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\4d13c868e60db0bc5428bdd58b885e43\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:52:13-72
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\4d13c868e60db0bc5428bdd58b885e43\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:48:13-79
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:firebase.auth+data:path:/+data:scheme:recaptcha
+ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\4d13c868e60db0bc5428bdd58b885e43\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:53:13-63:29
+meta-data#com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar
+ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\4d13c868e60db0bc5428bdd58b885e43\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:69:13-71:85
+	android:value
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\4d13c868e60db0bc5428bdd58b885e43\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:71:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\ROG\.gradle\caches\transforms-3\4d13c868e60db0bc5428bdd58b885e43\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:70:17-109
+meta-data#com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar
+ADDED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\ROG\.gradle\caches\transforms-3\de2f7fa8543bfebedff27626973c03eb\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:12:13-14:85
+	android:value
+		ADDED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\ROG\.gradle\caches\transforms-3\de2f7fa8543bfebedff27626973c03eb\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:14:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\ROG\.gradle\caches\transforms-3\de2f7fa8543bfebedff27626973c03eb\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:13:17-116
+service#androidx.credentials.playservices.CredentialProviderMetadataHolder
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ROG\.gradle\caches\transforms-3\f82992acf4f9a5a9415d1f97b897db05\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:24:9-32:19
+	android:enabled
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ROG\.gradle\caches\transforms-3\f82992acf4f9a5a9415d1f97b897db05\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:26:13-35
+	android:exported
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ROG\.gradle\caches\transforms-3\f82992acf4f9a5a9415d1f97b897db05\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ROG\.gradle\caches\transforms-3\f82992acf4f9a5a9415d1f97b897db05\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:28:13-60
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ROG\.gradle\caches\transforms-3\f82992acf4f9a5a9415d1f97b897db05\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:25:13-94
+meta-data#androidx.credentials.CREDENTIAL_PROVIDER_KEY
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ROG\.gradle\caches\transforms-3\f82992acf4f9a5a9415d1f97b897db05\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:29:13-31:104
+	android:value
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ROG\.gradle\caches\transforms-3\f82992acf4f9a5a9415d1f97b897db05\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:31:17-101
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ROG\.gradle\caches\transforms-3\f82992acf4f9a5a9415d1f97b897db05\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:30:17-76
+activity#androidx.credentials.playservices.HiddenActivity
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ROG\.gradle\caches\transforms-3\f82992acf4f9a5a9415d1f97b897db05\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:34:9-41:20
+	android:fitsSystemWindows
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ROG\.gradle\caches\transforms-3\f82992acf4f9a5a9415d1f97b897db05\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:39:13-45
+	android:enabled
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ROG\.gradle\caches\transforms-3\f82992acf4f9a5a9415d1f97b897db05\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ROG\.gradle\caches\transforms-3\f82992acf4f9a5a9415d1f97b897db05\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:38:13-37
+	android:configChanges
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ROG\.gradle\caches\transforms-3\f82992acf4f9a5a9415d1f97b897db05\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:36:13-87
+	android:theme
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ROG\.gradle\caches\transforms-3\f82992acf4f9a5a9415d1f97b897db05\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:40:13-48
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ROG\.gradle\caches\transforms-3\f82992acf4f9a5a9415d1f97b897db05\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:35:13-76
+provider#com.google.firebase.provider.FirebaseInitProvider
+ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\ROG\.gradle\caches\transforms-3\67af16c459212c92835168444b2f7c46\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:23:9-28:39
+	android:authorities
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\ROG\.gradle\caches\transforms-3\67af16c459212c92835168444b2f7c46\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:25:13-72
+	android:exported
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\ROG\.gradle\caches\transforms-3\67af16c459212c92835168444b2f7c46\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:27:13-37
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\ROG\.gradle\caches\transforms-3\67af16c459212c92835168444b2f7c46\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:26:13-43
+	android:initOrder
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\ROG\.gradle\caches\transforms-3\67af16c459212c92835168444b2f7c46\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:28:13-36
+	android:name
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\ROG\.gradle\caches\transforms-3\67af16c459212c92835168444b2f7c46\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:24:13-77
+meta-data#com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar
+ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\ROG\.gradle\caches\transforms-3\67af16c459212c92835168444b2f7c46\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:35:13-37:85
+	android:value
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\ROG\.gradle\caches\transforms-3\67af16c459212c92835168444b2f7c46\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:37:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\ROG\.gradle\caches\transforms-3\67af16c459212c92835168444b2f7c46\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:36:17-109
+uses-permission#com.google.android.providers.gsf.permission.READ_GSERVICES
+ADDED from [com.google.android.recaptcha:recaptcha:18.5.1] C:\Users\ROG\.gradle\caches\transforms-3\c857dd0bf852b225567ce3609a7dec4d\transformed\jetified-recaptcha-18.5.1\AndroidManifest.xml:9:5-98
+	android:name
+		ADDED from [com.google.android.recaptcha:recaptcha:18.5.1] C:\Users\ROG\.gradle\caches\transforms-3\c857dd0bf852b225567ce3609a7dec4d\transformed\jetified-recaptcha-18.5.1\AndroidManifest.xml:9:22-95
+activity#com.google.android.gms.auth.api.signin.internal.SignInHubActivity
+ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\ROG\.gradle\caches\transforms-3\a46467c50097dd040c146719ba723067\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:23:9-27:75
+	android:excludeFromRecents
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\ROG\.gradle\caches\transforms-3\a46467c50097dd040c146719ba723067\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:25:13-46
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\ROG\.gradle\caches\transforms-3\a46467c50097dd040c146719ba723067\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:26:13-37
+	android:theme
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\ROG\.gradle\caches\transforms-3\a46467c50097dd040c146719ba723067\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:27:13-72
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\ROG\.gradle\caches\transforms-3\a46467c50097dd040c146719ba723067\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:24:13-93
+service#com.google.android.gms.auth.api.signin.RevocationBoundService
+ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\ROG\.gradle\caches\transforms-3\a46467c50097dd040c146719ba723067\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:33:9-37:51
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\ROG\.gradle\caches\transforms-3\a46467c50097dd040c146719ba723067\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:35:13-36
+	android:visibleToInstantApps
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\ROG\.gradle\caches\transforms-3\a46467c50097dd040c146719ba723067\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:37:13-48
+	android:permission
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\ROG\.gradle\caches\transforms-3\a46467c50097dd040c146719ba723067\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:36:13-107
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\ROG\.gradle\caches\transforms-3\a46467c50097dd040c146719ba723067\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:34:13-89
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\ROG\.gradle\caches\transforms-3\1280241673bbb7bed5742a9954429609\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:20:9-22:45
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\ROG\.gradle\caches\transforms-3\1280241673bbb7bed5742a9954429609\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:22:19-43
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\ROG\.gradle\caches\transforms-3\1280241673bbb7bed5742a9954429609\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:21:19-78
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\ROG\.gradle\caches\transforms-3\1280241673bbb7bed5742a9954429609\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:20:19-85
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\ROG\.gradle\caches\transforms-3\8d6e12a8164cbff6b1deb8c041ea8a9d\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:6:9-122
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\ROG\.gradle\caches\transforms-3\8d6e12a8164cbff6b1deb8c041ea8a9d\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:6:66-119
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\ROG\.gradle\caches\transforms-3\8d6e12a8164cbff6b1deb8c041ea8a9d\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:6:20-65
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\ROG\.gradle\caches\transforms-3\b299c4acaf6798e041a5060d0fc0a498\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ROG\.gradle\caches\transforms-3\02718b280e8261e46de6acc677a9749f\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ROG\.gradle\caches\transforms-3\02718b280e8261e46de6acc677a9749f\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ROG\.gradle\caches\transforms-3\6f096ea5bf2d7b9307e6f0e86f999c56\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ROG\.gradle\caches\transforms-3\6f096ea5bf2d7b9307e6f0e86f999c56\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\ROG\.gradle\caches\transforms-3\3eb1283cde0de6d59b7de52f3b2986d7\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\ROG\.gradle\caches\transforms-3\3eb1283cde0de6d59b7de52f3b2986d7\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\ROG\.gradle\caches\transforms-3\b299c4acaf6798e041a5060d0fc0a498\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\ROG\.gradle\caches\transforms-3\b299c4acaf6798e041a5060d0fc0a498\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\ROG\.gradle\caches\transforms-3\b299c4acaf6798e041a5060d0fc0a498\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\ROG\.gradle\caches\transforms-3\b299c4acaf6798e041a5060d0fc0a498\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\ROG\.gradle\caches\transforms-3\b299c4acaf6798e041a5060d0fc0a498\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\ROG\.gradle\caches\transforms-3\b299c4acaf6798e041a5060d0fc0a498\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\ROG\.gradle\caches\transforms-3\b299c4acaf6798e041a5060d0fc0a498\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\ROG\.gradle\caches\transforms-3\34a9218f3b27da66aa7933fe69243709\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] C:\Users\ROG\.gradle\caches\transforms-3\34a9218f3b27da66aa7933fe69243709\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\ROG\.gradle\caches\transforms-3\34a9218f3b27da66aa7933fe69243709\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+permission#com.example.task71p.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\ROG\.gradle\caches\transforms-3\34a9218f3b27da66aa7933fe69243709\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] C:\Users\ROG\.gradle\caches\transforms-3\34a9218f3b27da66aa7933fe69243709\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\ROG\.gradle\caches\transforms-3\34a9218f3b27da66aa7933fe69243709\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\ROG\.gradle\caches\transforms-3\34a9218f3b27da66aa7933fe69243709\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\ROG\.gradle\caches\transforms-3\34a9218f3b27da66aa7933fe69243709\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+uses-permission#com.example.task71p.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\ROG\.gradle\caches\transforms-3\34a9218f3b27da66aa7933fe69243709\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\ROG\.gradle\caches\transforms-3\34a9218f3b27da66aa7933fe69243709\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ROG\.gradle\caches\transforms-3\02718b280e8261e46de6acc677a9749f\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ROG\.gradle\caches\transforms-3\02718b280e8261e46de6acc677a9749f\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ROG\.gradle\caches\transforms-3\02718b280e8261e46de6acc677a9749f\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ROG\.gradle\caches\transforms-3\6f096ea5bf2d7b9307e6f0e86f999c56\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ROG\.gradle\caches\transforms-3\6f096ea5bf2d7b9307e6f0e86f999c56\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ROG\.gradle\caches\transforms-3\6f096ea5bf2d7b9307e6f0e86f999c56\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ROG\.gradle\caches\transforms-3\6f096ea5bf2d7b9307e6f0e86f999c56\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ROG\.gradle\caches\transforms-3\6f096ea5bf2d7b9307e6f0e86f999c56\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ROG\.gradle\caches\transforms-3\6f096ea5bf2d7b9307e6f0e86f999c56\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ROG\.gradle\caches\transforms-3\6f096ea5bf2d7b9307e6f0e86f999c56\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ROG\.gradle\caches\transforms-3\6f096ea5bf2d7b9307e6f0e86f999c56\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ROG\.gradle\caches\transforms-3\6f096ea5bf2d7b9307e6f0e86f999c56\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ROG\.gradle\caches\transforms-3\6f096ea5bf2d7b9307e6f0e86f999c56\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ROG\.gradle\caches\transforms-3\6f096ea5bf2d7b9307e6f0e86f999c56\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ROG\.gradle\caches\transforms-3\6f096ea5bf2d7b9307e6f0e86f999c56\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ROG\.gradle\caches\transforms-3\6f096ea5bf2d7b9307e6f0e86f999c56\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ROG\.gradle\caches\transforms-3\6f096ea5bf2d7b9307e6f0e86f999c56\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ROG\.gradle\caches\transforms-3\6f096ea5bf2d7b9307e6f0e86f999c56\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ROG\.gradle\caches\transforms-3\6f096ea5bf2d7b9307e6f0e86f999c56\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ROG\.gradle\caches\transforms-3\6f096ea5bf2d7b9307e6f0e86f999c56\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ROG\.gradle\caches\transforms-3\6f096ea5bf2d7b9307e6f0e86f999c56\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ROG\.gradle\caches\transforms-3\6f096ea5bf2d7b9307e6f0e86f999c56\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ROG\.gradle\caches\transforms-3\6f096ea5bf2d7b9307e6f0e86f999c56\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ROG\.gradle\caches\transforms-3\6f096ea5bf2d7b9307e6f0e86f999c56\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+activity#com.google.android.play.core.common.PlayCoreDialogWrapperActivity
+ADDED from [com.google.android.play:core-common:2.0.3] C:\Users\ROG\.gradle\caches\transforms-3\2cd859c7629e0211bf366ca947e4b89f\transformed\jetified-core-common-2.0.3\AndroidManifest.xml:14:9-18:65
+	android:stateNotNeeded
+		ADDED from [com.google.android.play:core-common:2.0.3] C:\Users\ROG\.gradle\caches\transforms-3\2cd859c7629e0211bf366ca947e4b89f\transformed\jetified-core-common-2.0.3\AndroidManifest.xml:17:13-42
+	android:exported
+		ADDED from [com.google.android.play:core-common:2.0.3] C:\Users\ROG\.gradle\caches\transforms-3\2cd859c7629e0211bf366ca947e4b89f\transformed\jetified-core-common-2.0.3\AndroidManifest.xml:16:13-37
+	android:theme
+		ADDED from [com.google.android.play:core-common:2.0.3] C:\Users\ROG\.gradle\caches\transforms-3\2cd859c7629e0211bf366ca947e4b89f\transformed\jetified-core-common-2.0.3\AndroidManifest.xml:18:13-62
+	android:name
+		ADDED from [com.google.android.play:core-common:2.0.3] C:\Users\ROG\.gradle\caches\transforms-3\2cd859c7629e0211bf366ca947e4b89f\transformed\jetified-core-common-2.0.3\AndroidManifest.xml:15:13-93

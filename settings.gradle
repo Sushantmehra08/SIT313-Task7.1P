@@ -1,0 +1,2 @@
+rootProject.name = 'Task71P'
+include ':app'

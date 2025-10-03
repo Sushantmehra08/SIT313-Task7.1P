@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.example.task71p.app-debug-40:/layout_activity_home.xml.flat",
+        "source": "com.example.task71p.app-main-42:/layout/activity_home.xml"
+    },
+    {
+        "merged": "com.example.task71p.app-debug-40:/layout_activity_login.xml.flat",
+        "source": "com.example.task71p.app-main-42:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.task71p.app-debug-40:/layout_activity_register.xml.flat",
+        "source": "com.example.task71p.app-main-42:/layout/activity_register.xml"
+    }
+]
